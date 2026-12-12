@@ -1,0 +1,9 @@
+{
+  "id": "my-taskflow",
+  "name": "FocusFlow",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Clean, subtly colorful task management with priorities, categories, always-open sidebar list, and full-page dashboard.",
+  "author": "FocusFlow",
+  "isDesktopOnly": false
+}
