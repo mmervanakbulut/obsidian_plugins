@@ -1,0 +1,9 @@
+{
+  "id": "my-pathtree",
+  "name": "PathTree",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Long-term goal roadmaps with phased progress trees, flexible status tracking, and optional per-topic Markdown notes.",
+  "author": "semender",
+  "isDesktopOnly": false
+}
